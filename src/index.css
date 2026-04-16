@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --ink: #1f2937;
+  --muted: #5f6b7a;
+  --line: #e4e8ef;
+  --brand: #0f62fe;
+  --success: #12805c;
+  --warn: #b26a00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(
+      circle at 0% -10%,
+      rgba(15, 98, 254, 0.12),
+      transparent 36%
+    ),
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(25, 122, 72, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(180deg, #f8faff 0%, var(--bg) 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.focus-field {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-800 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200;
+}
+
+.app-shell {
+  @apply min-h-screen;
+}
+
+.page-wrap {
+  @apply mx-auto w-full max-w-[1240px] px-4 py-6 sm:px-6;
+}
+
+.card {
+  @apply rounded-xl border border-slate-200 bg-white shadow-sm;
+}
+
+.subtle-text {
+  @apply text-sm text-slate-500;
+}
+
+.status-chip {
+  @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold;
+}
